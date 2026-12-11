@@ -15,6 +15,7 @@ const Layout = ({
   return (
     <>
       <html lang={htmlLang}>
+          <head>
         <title>{title}</title>
         <meta name="description" content={description} />
         <meta name="business-profile-verification"
