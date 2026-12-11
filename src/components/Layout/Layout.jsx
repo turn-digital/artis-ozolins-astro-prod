@@ -17,8 +17,8 @@ const Layout = ({
       <html lang={htmlLang}>
           <head>
         <title>{title}</title>
+        <meta name="business-profile-verification" content="RtpFyefGbXic9Eadvsoa3I84wwDr8fZU5M9KroU8eeg" />
         <meta name="description" content={description} />
-        <meta name="business-profile-verification" content="RtpFyefGbXic9Eadvsoa3I84wwDr8fZU5M9KroU8eeg">
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <script
           defer
